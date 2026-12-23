@@ -1,0 +1,69 @@
+.env.example
+
+
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+
+
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Build & TypeScript Outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment Variables (NEVER push real secrets)
+.env
+.env.*
+!.env.example
+
+# Prisma Generated Client & Local Databases
+prisma/generated/
+src/generated/
+src/generated/prisma/
+generated/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# AI Coding Agents & Tooling Folders
+.agents/
+.claude/
+.windsurf/
+.windsurfrules
+.cursor/
+.cursorrules
+.aider*
+.copilot/
+.codex/
+.gemini/
+skills-lock.json
+
+# Logs & Debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Testing & Coverage
+coverage/
+
+# IDE & OS Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
